@@ -1,0 +1,22 @@
+================================================================================
+📊 PODSUMOWANIE EXPERCKIEJ OCENY AUDYTU vs BASE FIFO & GROUND TRUTH - project llvm/llvm-project
+================================================================================
+ Poz. FIFO                         Tytuł PR    Twoja Ocena Ground Truth w Bazie Pioretyzacja LLMu (Wariant D)
+         1 [mlir] Extract RHS rows once whe    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+         2 [mlir][linalg][elementwise] Fold    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+         3 [X86] combineConcatVectorOps - r     P1 (Ważny)       P0 (Krytyczny)                   P2 (Średni)
+         4 [libc][math][c23] Add acoshf16 C     P1 (Ważny)           P3 (Niski)                    P1 (Ważny)
+         5 [CIR] Upstream support for emitt     P3 (Niski)       P0 (Krytyczny)                   P2 (Średni)
+         6 [Headers][NFC] Steps to allow sh    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
+         7 [VPlan] Account for dead FOR spl P0 (Krytyczny)       P0 (Krytyczny)                   P2 (Średni)
+         8 [AMDGPU][NPM] Port AMDGPUMarkLas    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
+         9 [RISCV] Add Qualcomm uC Xqcilb (    P2 (Średni)       P0 (Krytyczny)                P0 (Krytyczny)
+        10 [mlir][TilingInterface] Make `ti    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+
+--------------------------------------------------------------------------------
+📈 JAKOŚĆ KOLEJKI FIFO W ŚWIETLE TWOJEJ EXPERCKIEJ OCENY:
+• NDCG@5 dla FIFO:                   0.5744 (jak dobrze czołówka FIFO odzwierciedla Twój priorytet)
+• NDCG@10 dla FIFO:                  0.7791
+• MRR dla FIFO:                      0.1429 (pozycja pierwszego najpilniejszego PR wg Ciebie)
+• Liczba inwersji błędnych w FIFO:   14 z 45 możliwych (31.1%)
+• Korelacja Twojej oceny z Ground Truth: -0.0941 (Spearman)
