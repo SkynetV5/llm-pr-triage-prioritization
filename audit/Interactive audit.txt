@@ -12,11 +12,50 @@
          8 [AMDGPU][NPM] Port AMDGPUMarkLas    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
          9 [RISCV] Add Qualcomm uC Xqcilb (    P2 (Średni)       P0 (Krytyczny)                P0 (Krytyczny)
         10 [mlir][TilingInterface] Make `ti    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+        11 [RISCV] Add MC layer support for     P1 (Ważny)           P3 (Niski)                   P2 (Średni)
+        12 [mlir][mpi] Lowering MPI_Allredu    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+        13 [RISCV][Xqccmp] Correctly Parse/    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
+        14 [X86Backend][M68KBackend] Make C    P2 (Średni)           P3 (Niski)                   P2 (Średni)
+        15 [AMDGPU] Set hasSideEffects=0 fo    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+        16 [HLSL] Resource initialization b     P1 (Ważny)           P3 (Niski)                   P2 (Średni)
+        17 [mlir] [dataflow] : Improve the      P1 (Ważny)           P1 (Ważny)                   P2 (Średni)
+        18 [Modules] Fix an identifier hidi P0 (Krytyczny)           P1 (Ważny)                   P2 (Średni)
+        19 [clang][Dependency Scanning] Add     P1 (Ważny)           P1 (Ważny)                   P2 (Średni)
+        20 [LLVM][TableGen] Move DecoderEmi    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
 
 --------------------------------------------------------------------------------
 📈 JAKOŚĆ KOLEJKI FIFO W ŚWIETLE TWOJEJ EXPERCKIEJ OCENY:
-• NDCG@5 dla FIFO:                   0.5744 (jak dobrze czołówka FIFO odzwierciedla Twój priorytet)
-• NDCG@10 dla FIFO:                  0.7791
+• NDCG@5 dla FIFO:                   0.4639 (jak dobrze czołówka FIFO odzwierciedla Twój priorytet)
+• NDCG@10 dla FIFO:                  0.5681
 • MRR dla FIFO:                      0.1429 (pozycja pierwszego najpilniejszego PR wg Ciebie)
-• Liczba inwersji błędnych w FIFO:   14 z 45 możliwych (31.1%)
-• Korelacja Twojej oceny z Ground Truth: -0.0941 (Spearman)
+• Liczba inwersji błędnych w FIFO:   75 z 190 możliwych (39.5%)
+• Korelacja Twojej oceny z Ground Truth: -0.1740 (Spearman)
+================================================================================
+
+
+
+================================================================================
+📊 PODSUMOWANIE EXPERCKIEJ OCENY AUDYTU vs BASE FIFO & GROUND TRUTH - project metabase/metabase
+================================================================================
+ Poz. FIFO                         Tytuł PR    Twoja Ocena Ground Truth w Bazie Pioretyzacja LLMu (Wariant D)
+         1 Replace findDOMNode in core comp    P2 (Średni)          P2 (Średni)                   P2 (Średni)
+         2 fix(sdk): Consolidate StaticQues    P2 (Średni)           P3 (Niski)                P0 (Krytyczny)
+         3 feat(sdk): Ensure that all dashb    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
+         4 Add function browser to the cust    P2 (Średni)           P3 (Niski)                P0 (Krytyczny)
+         5 Setting shouldUpdateUrl to false     P1 (Ważny)           P3 (Niski)                   P2 (Średni)
+         6 feat: prepare fe part of split-p    P2 (Średni)       P0 (Krytyczny)                   P2 (Średni)
+         7            `integer()` for MySQL    P2 (Średni)           P1 (Ważny)                   P2 (Średni)
+         8 fix bars width on dst timezone d P0 (Krytyczny)       P0 (Krytyczny)                    P1 (Ważny)
+         9 Don't update the "active" index      P1 (Ważny)           P3 (Niski)                P0 (Krytyczny)
+        10 [VISUALIZER] Support Dashboard D    P2 (Średni)           P3 (Niski)                    P1 (Ważny)
+        11 [Admin] Modernize components for    P2 (Średni)           P3 (Niski)                   P2 (Średni)
+        12 Add more tests to cover missing      P3 (Niski)           P3 (Niski)                   P2 (Średni)
+
+--------------------------------------------------------------------------------
+📈 JAKOŚĆ KOLEJKI FIFO W ŚWIETLE TWOJEJ EXPERCKIEJ OCENY:
+• NDCG@5 dla FIFO:                   0.5486 (jak dobrze czołówka FIFO odzwierciedla Twój priorytet)
+• NDCG@10 dla FIFO:                  0.7639
+• MRR dla FIFO:                      0.1250 (pozycja pierwszego najpilniejszego PR wg Ciebie)
+• Liczba inwersji błędnych w FIFO:   17 z 66 możliwych (25.8%)
+• Korelacja Twojej oceny z Ground Truth: +0.1454 (Spearman)
+================================================================================

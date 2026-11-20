@@ -309,6 +309,7 @@ for idx, row in df_raw.iterrows():
     records.append(
         {
             "repo": repo_name,
+            "pr_url": pr.get("url", ""),
             "username": username,
             "has_api_error": has_api_error,
             "is_bot": is_bot,

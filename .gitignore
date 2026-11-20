@@ -87,6 +87,7 @@ ipython_config.py
 cleaned_dataset.csv
 github_prs_ground_truth.csv
 github_pr_issue_traces_raw_2025_10k.jsonl
+pull_requests.csv
 
 # pyenv
 #   For a library or package, you might want to ignore these files since the code is
