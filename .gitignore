@@ -88,6 +88,14 @@ cleaned_dataset.csv
 github_prs_ground_truth.csv
 github_pr_issue_traces_raw_2025_10k.jsonl
 pull_requests.csv
+pr_commit_details.parquet
+pr_review_comments.parquet
+pr_comments.parquet
+pull_request.parquet
+pr_reviews.parquet
+aidev_pr_ai_human_effort_clean.csv
+aidev_repositories_with_prs.jsonl
+
 
 # pyenv
 #   For a library or package, you might want to ignore these files since the code is
