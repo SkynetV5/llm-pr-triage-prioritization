@@ -1,0 +1,196 @@
+,k_features,Features,Model,CV_ROC_AUC,CV_ROC_AUC_std,CV_F1,CV_Recall,Test_ROC_AUC,Test_F1,Test_Acc
+142,3,"additions, deletions, changed_files",HistGradientBoostingClassifier(random_state=35),0.6183,0.0027,0.4854,0.4173,0.6225,0.4915,0.5927
+175,4,"additions, deletions, total_changes, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6181,0.0025,0.4807,0.4102,0.6219,0.488,0.5926
+58,2,"additions, deletions",HistGradientBoostingClassifier(random_state=35),0.6137,0.0023,0.4756,0.404,0.6185,0.4845,0.5925
+139,3,"additions, deletions, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6176,0.0027,0.4757,0.4023,0.6211,0.4827,0.5922
+178,4,"additions, deletions, total_changes, changed_files",HistGradientBoostingClassifier(random_state=35),0.6182,0.0027,0.4834,0.4143,0.6214,0.488,0.592
+143,3,"additions, deletions, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6107,0.0028,0.4746,0.4011,0.6168,0.4678,0.5919
+55,2,"additions, deletions","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6141,0.0024,0.4748,0.4021,0.6183,0.482,0.5916
+166,3,"deletions, total_changes, changed_files",HistGradientBoostingClassifier(random_state=35),0.6174,0.0028,0.4871,0.4214,0.6216,0.493,0.5915
+127,3,"additions, deletions, total_changes","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6136,0.0024,0.4734,0.3998,0.6182,0.4828,0.5913
+167,3,"deletions, total_changes, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6108,0.0043,0.4739,0.4014,0.6131,0.4829,0.5909
+130,3,"additions, deletions, total_changes",HistGradientBoostingClassifier(random_state=35),0.6138,0.0022,0.4768,0.4058,0.618,0.4837,0.5909
+54,2,"additions, deletions","DecisionTreeClassifier(max_depth=6, random_state=35)",0.6121,0.0027,0.4639,0.3862,0.6172,0.4853,0.5909
+126,3,"additions, deletions, total_changes","DecisionTreeClassifier(max_depth=6, random_state=35)",0.6117,0.0025,0.4607,0.3808,0.6173,0.4853,0.5909
+94,2,"deletions, total_changes",HistGradientBoostingClassifier(random_state=35),0.6133,0.0022,0.4784,0.409,0.6178,0.4862,0.5907
+131,3,"additions, deletions, total_changes","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6086,0.0028,0.4768,0.4061,0.6128,0.4603,0.5905
+179,4,"additions, deletions, total_changes, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6092,0.0031,0.4644,0.3854,0.6117,0.4654,0.5902
+90,2,"deletions, total_changes","DecisionTreeClassifier(max_depth=6, random_state=35)",0.6097,0.002,0.4757,0.406,0.6154,0.4864,0.59
+163,3,"deletions, total_changes, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.616,0.0025,0.4793,0.4102,0.6193,0.4887,0.5898
+91,2,"deletions, total_changes","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.613,0.0024,0.4777,0.4072,0.6171,0.4864,0.5897
+174,4,"additions, deletions, total_changes, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.613,0.0017,0.48,0.4146,0.6173,0.4569,0.589
+155,3,"additions, total_changes, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5976,0.0042,0.4237,0.3312,0.6039,0.45,0.589
+138,3,"additions, deletions, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.613,0.0016,0.478,0.4112,0.6173,0.4572,0.5888
+95,2,"deletions, total_changes","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6098,0.0026,0.4681,0.3931,0.6098,0.4567,0.5886
+154,3,"additions, total_changes, changed_files",HistGradientBoostingClassifier(random_state=35),0.6069,0.0019,0.4578,0.3779,0.6107,0.4617,0.5883
+70,2,"additions, total_changes",HistGradientBoostingClassifier(random_state=35),0.605,0.0016,0.4543,0.3738,0.61,0.4616,0.588
+162,3,"deletions, total_changes, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.6112,0.0021,0.4807,0.4153,0.6151,0.5103,0.5877
+71,2,"additions, total_changes","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5981,0.0044,0.4395,0.3505,0.5957,0.4468,0.5875
+129,3,"additions, deletions, total_changes","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6087,0.002,0.4875,0.4265,0.6135,0.4911,0.587
+59,2,"additions, deletions","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6093,0.0022,0.4685,0.3932,0.6063,0.4349,0.5868
+67,2,"additions, total_changes","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5995,0.0014,0.4496,0.3674,0.6047,0.46,0.5867
+103,2,"deletions, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6119,0.0026,0.4907,0.4329,0.615,0.4959,0.5861
+177,4,"additions, deletions, total_changes, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6085,0.0024,0.4963,0.4448,0.6124,0.5047,0.5861
+102,2,"deletions, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.6103,0.0025,0.4843,0.4219,0.6131,0.4901,0.5856
+107,2,"deletions, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6051,0.0033,0.4755,0.4089,0.6078,0.4679,0.5852
+106,2,"deletions, changed_files",HistGradientBoostingClassifier(random_state=35),0.6118,0.0025,0.4896,0.431,0.6149,0.4937,0.5852
+93,2,"deletions, total_changes","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6072,0.0023,0.4907,0.4355,0.6113,0.485,0.5843
+141,3,"additions, deletions, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6081,0.0024,0.4974,0.4484,0.6123,0.5063,0.5838
+21,1,deletions,"AdaBoostClassifier(n_estimators=100, random_state=35)",0.606,0.0023,0.4921,0.4385,0.6097,0.4985,0.5837
+57,2,"additions, deletions","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6071,0.0019,0.4935,0.4405,0.6117,0.5001,0.5833
+19,1,deletions,"RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6057,0.0023,0.4801,0.4178,0.6093,0.4865,0.5832
+18,1,deletions,"DecisionTreeClassifier(max_depth=6, random_state=35)",0.6056,0.0021,0.4815,0.4199,0.6089,0.4866,0.583
+151,3,"additions, total_changes, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5967,0.0011,0.4356,0.3502,0.6004,0.4487,0.5824
+22,1,deletions,HistGradientBoostingClassifier(random_state=35),0.6056,0.0024,0.4803,0.4183,0.6091,0.4886,0.5822
+165,3,"deletions, total_changes, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6079,0.0024,0.5018,0.4563,0.6113,0.5191,0.5821
+105,2,"deletions, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.6077,0.0026,0.4945,0.4434,0.6109,0.4969,0.5819
+20,1,deletions,"ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6063,0.0024,0.433,0.3458,0.6099,0.4394,0.5813
+176,4,"additions, deletions, total_changes, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5952,0.002,0.3694,0.2663,0.5992,0.3811,0.5811
+23,1,deletions,"MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.6063,0.0024,0.4763,0.4126,0.6099,0.4306,0.5811
+92,2,"deletions, total_changes","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6035,0.0022,0.3687,0.2663,0.6071,0.3733,0.5779
+56,2,"additions, deletions","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5951,0.0016,0.3389,0.2346,0.5995,0.3474,0.5769
+104,2,"deletions, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.6021,0.0025,0.3652,0.2628,0.6055,0.3709,0.5769
+128,3,"additions, deletions, total_changes","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5903,0.0015,0.3425,0.239,0.5942,0.3518,0.5762
+79,2,"additions, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5846,0.0016,0.3972,0.3058,0.5891,0.4062,0.5742
+164,3,"deletions, total_changes, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5942,0.0019,0.3243,0.2212,0.5981,0.3313,0.5733
+140,3,"additions, deletions, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5886,0.0017,0.314,0.2115,0.5922,0.3212,0.5731
+119,2,"total_changes, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5835,0.0012,0.4214,0.3389,0.5875,0.445,0.5731
+66,2,"additions, total_changes","DecisionTreeClassifier(max_depth=6, random_state=35)",0.5835,0.0013,0.4303,0.354,0.5893,0.387,0.573
+83,2,"additions, changed_files","MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5823,0.0014,0.4023,0.3132,0.5869,0.4086,0.5728
+82,2,"additions, changed_files",HistGradientBoostingClassifier(random_state=35),0.5838,0.0017,0.4018,0.3115,0.588,0.4097,0.5725
+115,2,"total_changes, changed_files","RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5862,0.001,0.414,0.3266,0.5897,0.4199,0.5725
+118,2,"total_changes, changed_files",HistGradientBoostingClassifier(random_state=35),0.5859,0.001,0.4107,0.3224,0.5901,0.4225,0.5725
+150,3,"additions, total_changes, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.5864,0.0019,0.4235,0.3461,0.5912,0.3824,0.5723
+117,2,"total_changes, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.5833,0.0015,0.4096,0.3227,0.5871,0.4129,0.5721
+78,2,"additions, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.5827,0.0017,0.3612,0.2624,0.5865,0.3715,0.572
+153,3,"additions, total_changes, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.5834,0.0015,0.4236,0.3416,0.5871,0.4142,0.5717
+69,2,"additions, total_changes","AdaBoostClassifier(n_estimators=100, random_state=35)",0.5813,0.001,0.4067,0.3196,0.5845,0.4279,0.5716
+81,2,"additions, changed_files","AdaBoostClassifier(n_estimators=100, random_state=35)",0.5816,0.0014,0.3784,0.2828,0.5856,0.3836,0.5712
+30,1,total_changes,"DecisionTreeClassifier(max_depth=6, random_state=35)",0.5792,0.0007,0.3903,0.2984,0.5834,0.3964,0.571
+33,1,total_changes,"AdaBoostClassifier(n_estimators=100, random_state=35)",0.5801,0.001,0.4028,0.3154,0.5832,0.3981,0.571
+68,2,"additions, total_changes","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5805,0.0012,0.3389,0.2387,0.5847,0.3497,0.571
+32,1,total_changes,"ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5807,0.0012,0.3882,0.2946,0.5844,0.3968,0.5708
+35,1,total_changes,"MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5806,0.0012,0.3956,0.3062,0.5845,0.4337,0.5707
+114,2,"total_changes, changed_files","DecisionTreeClassifier(max_depth=6, random_state=35)",0.5837,0.0012,0.4285,0.3513,0.5874,0.4643,0.5707
+34,1,total_changes,HistGradientBoostingClassifier(random_state=35),0.5798,0.001,0.409,0.3224,0.5825,0.4168,0.5703
+116,2,"total_changes, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5839,0.0016,0.3471,0.2468,0.5874,0.3552,0.5703
+10,1,additions,HistGradientBoostingClassifier(random_state=35),0.5754,0.0012,0.4115,0.3276,0.5799,0.4321,0.5699
+44,1,changed_files,"ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5782,0.0016,0.3796,0.2847,0.5812,0.3918,0.5698
+45,1,changed_files,"AdaBoostClassifier(n_estimators=100, random_state=35)",0.578,0.0015,0.3861,0.2924,0.5809,0.3918,0.5698
+9,1,additions,"AdaBoostClassifier(n_estimators=100, random_state=35)",0.5767,0.0011,0.4309,0.3561,0.5813,0.443,0.5698
+47,1,changed_files,"MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5781,0.0016,0.3941,0.3036,0.5811,0.3918,0.5698
+46,1,changed_files,HistGradientBoostingClassifier(random_state=35),0.578,0.0016,0.3761,0.2807,0.5803,0.3918,0.5698
+11,1,additions,"MLPClassifier(early_stopping=True, hidden_layer_sizes=(64, 32), max_iter=30,
+              random_state=35)",0.5772,0.0012,0.4012,0.3177,0.5814,0.454,0.5698
+80,2,"additions, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5828,0.0016,0.3412,0.2407,0.5863,0.3492,0.5697
+43,1,changed_files,"RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5782,0.0015,0.3813,0.2865,0.5805,0.3881,0.5697
+6,1,additions,"DecisionTreeClassifier(max_depth=6, random_state=35)",0.575,0.0008,0.4133,0.3319,0.5804,0.4508,0.5695
+152,3,"additions, total_changes, changed_files","ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5828,0.0016,0.3207,0.2196,0.5865,0.3279,0.5695
+31,1,total_changes,"RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5801,0.0009,0.4039,0.3155,0.5826,0.4047,0.5694
+42,1,changed_files,"DecisionTreeClassifier(max_depth=6, random_state=35)",0.5781,0.0015,0.3813,0.2865,0.5806,0.3852,0.5692
+8,1,additions,"ExtraTreesClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.577,0.0011,0.3812,0.288,0.5814,0.3885,0.5691
+7,1,additions,"RandomForestClassifier(max_depth=8, n_jobs=-1, random_state=35)",0.5759,0.001,0.415,0.3321,0.5814,0.4241,0.569
+168,4,"additions, deletions, total_changes, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5817,0.0017,0.2166,0.1306,0.5852,0.2223,0.5619
+170,4,"additions, deletions, total_changes, changed_files",RidgeClassifier(random_state=35),0.5815,0.0017,0.2095,0.1253,0.5851,0.2162,0.5616
+171,4,"additions, deletions, total_changes, changed_files",LinearDiscriminantAnalysis(),0.5815,0.0017,0.2096,0.1255,0.5851,0.2164,0.5616
+156,3,"deletions, total_changes, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5805,0.0015,0.2132,0.1281,0.5838,0.2186,0.5614
+96,2,"deletions, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5835,0.0016,0.2133,0.1284,0.587,0.2199,0.5612
+132,3,"additions, deletions, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5805,0.0015,0.2121,0.1274,0.5837,0.2173,0.5611
+169,4,"additions, deletions, total_changes, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5748,0.0099,0.2189,0.1334,0.5795,0.2165,0.561
+159,3,"deletions, total_changes, changed_files",LinearDiscriminantAnalysis(),0.5804,0.0015,0.2065,0.1232,0.5837,0.2116,0.5606
+158,3,"deletions, total_changes, changed_files",RidgeClassifier(random_state=35),0.5804,0.0015,0.2063,0.1231,0.5837,0.2114,0.5606
+134,3,"additions, deletions, changed_files",RidgeClassifier(random_state=35),0.5804,0.0015,0.2053,0.1224,0.5837,0.2108,0.5605
+135,3,"additions, deletions, changed_files",LinearDiscriminantAnalysis(),0.5804,0.0015,0.2055,0.1225,0.5837,0.2109,0.5605
+99,2,"deletions, changed_files",LinearDiscriminantAnalysis(),0.5835,0.0016,0.2078,0.1243,0.5869,0.2129,0.5604
+157,3,"deletions, total_changes, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5797,0.005,0.2287,0.1401,0.5794,0.2124,0.5603
+98,2,"deletions, changed_files",RidgeClassifier(random_state=35),0.5835,0.0016,0.2075,0.1241,0.5869,0.2125,0.5603
+144,3,"additions, total_changes, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5771,0.0023,0.209,0.1252,0.58,0.2139,0.56
+133,3,"additions, deletions, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5806,0.0052,0.2268,0.1387,0.5763,0.2095,0.5599
+108,2,"total_changes, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5757,0.002,0.2092,0.1255,0.5788,0.2142,0.5598
+72,2,"additions, changed_files","LogisticRegression(max_iter=1000, random_state=35)",0.5757,0.0019,0.2089,0.1252,0.5786,0.2139,0.5598
+36,1,changed_files,"LogisticRegression(max_iter=1000, random_state=35)",0.5781,0.0016,0.2089,0.1253,0.5811,0.2151,0.5598
+38,1,changed_files,RidgeClassifier(random_state=35),0.5781,0.0016,0.2037,0.1214,0.5811,0.2083,0.5596
+39,1,changed_files,LinearDiscriminantAnalysis(),0.5781,0.0016,0.2037,0.1214,0.5811,0.2083,0.5596
+111,2,"total_changes, changed_files",LinearDiscriminantAnalysis(),0.5756,0.0019,0.2036,0.1213,0.5787,0.2086,0.5595
+145,3,"additions, total_changes, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5773,0.0049,0.2265,0.1387,0.5717,0.2089,0.5595
+110,2,"total_changes, changed_files",RidgeClassifier(random_state=35),0.5756,0.0019,0.2035,0.1212,0.5787,0.2083,0.5594
+147,3,"additions, total_changes, changed_files",LinearDiscriminantAnalysis(),0.5769,0.0022,0.2032,0.1209,0.5798,0.2078,0.5594
+146,3,"additions, total_changes, changed_files",RidgeClassifier(random_state=35),0.5769,0.0022,0.2031,0.1208,0.5798,0.2077,0.5594
+75,2,"additions, changed_files",LinearDiscriminantAnalysis(),0.5757,0.0019,0.2034,0.1211,0.5786,0.208,0.5593
+74,2,"additions, changed_files",RidgeClassifier(random_state=35),0.5757,0.0019,0.2032,0.121,0.5786,0.2078,0.5593
+112,2,"total_changes, changed_files",QuadraticDiscriminantAnalysis(),0.543,0.0008,0.1947,0.1152,0.5481,0.2019,0.5592
+100,2,"deletions, changed_files",QuadraticDiscriminantAnalysis(),0.5432,0.0011,0.1928,0.1137,0.5469,0.1978,0.5588
+76,2,"additions, changed_files",QuadraticDiscriminantAnalysis(),0.5413,0.0007,0.1953,0.1156,0.5467,0.2011,0.5588
+161,3,"deletions, total_changes, changed_files",GaussianNB(),0.5463,0.0014,0.1888,0.1109,0.5501,0.1937,0.5587
+109,2,"total_changes, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5765,0.0045,0.222,0.1353,0.5719,0.1943,0.5587
+136,3,"additions, deletions, changed_files",QuadraticDiscriminantAnalysis(),0.5465,0.0013,0.1988,0.1182,0.5516,0.2037,0.5586
+160,3,"deletions, total_changes, changed_files",QuadraticDiscriminantAnalysis(),0.5466,0.0014,0.1974,0.1171,0.5517,0.2022,0.5586
+137,3,"additions, deletions, changed_files",GaussianNB(),0.5466,0.0011,0.1927,0.1137,0.5505,0.1971,0.5585
+101,2,"deletions, changed_files",GaussianNB(),0.5421,0.0015,0.1895,0.1112,0.5448,0.193,0.5585
+148,3,"additions, total_changes, changed_files",QuadraticDiscriminantAnalysis(),0.5449,0.001,0.1954,0.1158,0.5501,0.2014,0.5585
+97,2,"deletions, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.581,0.0069,0.224,0.1367,0.5859,0.1954,0.5584
+73,2,"additions, changed_files","SGDClassifier(loss='log_loss', random_state=35)",0.5768,0.0036,0.2208,0.1344,0.5727,0.1921,0.5583
+173,4,"additions, deletions, total_changes, changed_files",GaussianNB(),0.548,0.001,0.1897,0.1115,0.552,0.1934,0.5583
+113,2,"total_changes, changed_files",GaussianNB(),0.542,0.0007,0.1896,0.1116,0.546,0.1952,0.5582
+149,3,"additions, total_changes, changed_files",GaussianNB(),0.5449,0.0006,0.1899,0.1117,0.5489,0.1943,0.5581
+77,2,"additions, changed_files",GaussianNB(),0.5421,0.0006,0.1904,0.1122,0.5463,0.1963,0.558
+172,4,"additions, deletions, total_changes, changed_files",QuadraticDiscriminantAnalysis(),0.5458,0.0013,0.194,0.1148,0.551,0.1985,0.558
+37,1,changed_files,"SGDClassifier(loss='log_loss', random_state=35)",0.5781,0.0016,0.2005,0.1192,0.5811,0.192,0.5579
+41,1,changed_files,GaussianNB(),0.5308,0.0008,0.1805,0.105,0.5329,0.1864,0.5575
+40,1,changed_files,QuadraticDiscriminantAnalysis(),0.5308,0.0008,0.1805,0.105,0.5329,0.1864,0.5575
+120,3,"additions, deletions, total_changes","LogisticRegression(max_iter=1000, random_state=35)",0.5842,0.0014,0.1716,0.0991,0.5883,0.1753,0.5568
+122,3,"additions, deletions, total_changes",RidgeClassifier(random_state=35),0.584,0.0014,0.165,0.0947,0.5881,0.169,0.5561
+123,3,"additions, deletions, total_changes",LinearDiscriminantAnalysis(),0.584,0.0014,0.1652,0.0949,0.5881,0.1691,0.5561
+48,2,"additions, deletions","LogisticRegression(max_iter=1000, random_state=35)",0.5844,0.0014,0.1655,0.0951,0.5883,0.169,0.5556
+50,2,"additions, deletions",RidgeClassifier(random_state=35),0.5842,0.0014,0.1603,0.0917,0.5881,0.164,0.5551
+51,2,"additions, deletions",LinearDiscriminantAnalysis(),0.5842,0.0014,0.1604,0.0918,0.5881,0.164,0.555
+84,2,"deletions, total_changes","LogisticRegression(max_iter=1000, random_state=35)",0.5871,0.0016,0.1575,0.0898,0.591,0.1609,0.5546
+86,2,"deletions, total_changes",RidgeClassifier(random_state=35),0.5868,0.0016,0.1519,0.0862,0.5907,0.1555,0.554
+53,2,"additions, deletions",GaussianNB(),0.5615,0.0038,0.1568,0.0895,0.5677,0.1609,0.554
+87,2,"deletions, total_changes",LinearDiscriminantAnalysis(),0.5868,0.0016,0.1523,0.0864,0.5907,0.1557,0.554
+0,1,additions,"LogisticRegression(max_iter=1000, random_state=35)",0.5772,0.0012,0.1554,0.0886,0.5814,0.1602,0.5539
+125,3,"additions, deletions, total_changes",GaussianNB(),0.5595,0.0037,0.1573,0.0898,0.5656,0.1609,0.5539
+60,2,"additions, total_changes","LogisticRegression(max_iter=1000, random_state=35)",0.5798,0.0012,0.1574,0.0899,0.5837,0.1602,0.5538
+24,1,total_changes,"LogisticRegression(max_iter=1000, random_state=35)",0.5806,0.0012,0.1558,0.0888,0.5845,0.1588,0.5537
+12,1,deletions,"LogisticRegression(max_iter=1000, random_state=35)",0.6063,0.0024,0.1417,0.0795,0.6099,0.1456,0.5535
+3,1,additions,LinearDiscriminantAnalysis(),0.5772,0.0012,0.1519,0.0863,0.5814,0.1564,0.5535
+2,1,additions,RidgeClassifier(random_state=35),0.5772,0.0012,0.1517,0.0862,0.5814,0.1563,0.5535
+62,2,"additions, total_changes",RidgeClassifier(random_state=35),0.5797,0.0012,0.153,0.087,0.5837,0.1561,0.5534
+27,1,total_changes,LinearDiscriminantAnalysis(),0.5806,0.0012,0.1517,0.0861,0.5845,0.1546,0.5533
+26,1,total_changes,RidgeClassifier(random_state=35),0.5806,0.0012,0.1515,0.086,0.5845,0.1545,0.5533
+89,2,"deletions, total_changes",GaussianNB(),0.5602,0.0045,0.149,0.0844,0.5663,0.1537,0.5533
+63,2,"additions, total_changes",LinearDiscriminantAnalysis(),0.5797,0.0012,0.1531,0.087,0.5837,0.1563,0.5533
+65,2,"additions, total_changes",GaussianNB(),0.5545,0.0025,0.1516,0.0861,0.5603,0.1556,0.5532
+52,2,"additions, deletions",QuadraticDiscriminantAnalysis(),0.5457,0.0035,0.1541,0.0879,0.5506,0.1586,0.5531
+88,2,"deletions, total_changes",QuadraticDiscriminantAnalysis(),0.5513,0.005,0.1481,0.084,0.5566,0.1541,0.553
+15,1,deletions,LinearDiscriminantAnalysis(),0.6063,0.0024,0.1365,0.0762,0.6099,0.1408,0.5529
+121,3,"additions, deletions, total_changes","SGDClassifier(loss='log_loss', random_state=35)",0.5833,0.0025,0.1917,0.1133,0.5928,0.1386,0.5529
+85,2,"deletions, total_changes","SGDClassifier(loss='log_loss', random_state=35)",0.5867,0.003,0.1769,0.103,0.5934,0.1434,0.5529
+14,1,deletions,RidgeClassifier(random_state=35),0.6063,0.0024,0.1363,0.0761,0.6099,0.1405,0.5528
+28,1,total_changes,QuadraticDiscriminantAnalysis(),0.5547,0.0031,0.1421,0.08,0.5601,0.1467,0.5527
+29,1,total_changes,GaussianNB(),0.5547,0.0031,0.1421,0.08,0.5601,0.1467,0.5527
+124,3,"additions, deletions, total_changes",QuadraticDiscriminantAnalysis(),0.5419,0.003,0.1499,0.0851,0.5463,0.1546,0.5527
+49,2,"additions, deletions","SGDClassifier(loss='log_loss', random_state=35)",0.5831,0.0017,0.1869,0.11,0.5899,0.1438,0.5526
+5,1,additions,GaussianNB(),0.5551,0.002,0.1431,0.0807,0.5614,0.1474,0.5523
+4,1,additions,QuadraticDiscriminantAnalysis(),0.5551,0.002,0.1431,0.0807,0.5614,0.1474,0.5523
+64,2,"additions, total_changes",QuadraticDiscriminantAnalysis(),0.5608,0.0028,0.1462,0.0829,0.5656,0.1512,0.5521
+25,1,total_changes,"SGDClassifier(loss='log_loss', random_state=35)",0.5806,0.0012,0.1509,0.0858,0.5845,0.1383,0.5518
+17,1,deletions,GaussianNB(),0.5574,0.0064,0.1281,0.071,0.5614,0.1319,0.5516
+16,1,deletions,QuadraticDiscriminantAnalysis(),0.5574,0.0064,0.1281,0.071,0.5614,0.1319,0.5516
+13,1,deletions,"SGDClassifier(loss='log_loss', random_state=35)",0.6063,0.0024,0.135,0.0754,0.6099,0.1294,0.5513
+61,2,"additions, total_changes","SGDClassifier(loss='log_loss', random_state=35)",0.5792,0.0013,0.1855,0.1091,0.5837,0.1347,0.5512
+1,1,additions,"SGDClassifier(loss='log_loss', random_state=35)",0.5772,0.0012,0.1481,0.0841,0.5814,0.1271,0.5498
